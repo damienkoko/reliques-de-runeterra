@@ -1,7 +1,7 @@
 export const story = 'Les reliques de Runeterra ont disparu. Un ancien pouvoir a dispersé les indices dans cette maison. Seul celui qui saura résoudre les énigmes des différentes régions pourra retrouver le coffre et découvrir son contenu.';
 export const regions = [
  {id:'aurore', name:'Demacia', title:'Le rempart de pétricite', seal:'AURORE', symbol:'shield', digit:'7', clue:"Je ronronne sans être un chat. Personne n'a jamais vu ma lumière s'éteindre, et chez moi l'hiver dure toute l'année.", theme:'dawn'},
- {id:'engrenage', name:'Piltover', title:'Le code Hextech', seal:'ENGRENAGE', symbol:'gear', digit:'3', clue:"Quatre éclats sont perdus : là où l'hiver reste accroché quand tu rentres chez toi, là où ton double te regarde, là où dorment tes pas, et là où des inconnus te parlent sans jamais t'entendre.", theme:'brass'},
+ {id:'engrenage', name:'Piltover', title:'Le code Hextech', seal:'ENGRENAGE', symbol:'gear', digit:'3', clue:"Quatre éclats sont perdus : là où des bergers veillent sans jamais dormir, là où ton double te regarde, là où dorment tes pas, et là où des inconnus te parlent sans jamais t'entendre.", theme:'brass'},
  {id:'lotus', name:'Ionia', title:"L’harmonie des runes", seal:'LOTUS', symbol:'lotus', digit:'9', clue:"Je connais mille mondes sans avoir voyagé. On me tourne sans me donner le vertige, et je te parle sans voix.", theme:'jade'},
  {id:'lanterne', name:'Îles obscures', title:'La lanterne des âmes perdues', seal:'LANTERNE', symbol:'lantern', digit:'4', clue:"Tes chiffres sont réunis, mais l'ordre de ton voyage est un piège. D'abord la brume, puis la lumière, ensuite l'harmonie, enfin la machine.", theme:'spectral'},
 ] as const;
