@@ -1,0 +1,1 @@
+import {createRoot} from 'react-dom/client';import {Kit} from './components/adventure/kit';import './styles.css';createRoot(document.getElementById('root')!).render(<Kit base={new URLSearchParams(location.search).get('b')!}/>);
