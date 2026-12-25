@@ -6,7 +6,7 @@ export const regions = [
  {id:'lanterne', name:'Îles obscures', title:'La lanterne des âmes perdues', seal:'LANTERNE', symbol:'lantern', digit:'4', clue:"Tes chiffres sont réunis, mais l'ordre de ton voyage est un piège. D'abord la brume, puis la lumière, ensuite l'harmonie, enfin la machine.", theme:'spectral'},
 ] as const;
 export type RegionId = typeof regions[number]['id'];
-export const finalClue = "J'ai un hublot mais je ne navigue pas. J'avale tes affaires, je les secoue, et je te les rends sans une tache.";
+export const finalClue = "Je porte une fenêtre sur le monde, mais personne ne me regarde jamais. Tous les yeux se posent juste au-dessus de moi. Ouvre-moi : ton trésor était sous ton nez depuis le début.";
 export interface Settings {name:string; digits:string[]; clues:string[]; final:string; origin:string; checks:boolean[]}
 export const defaults: Settings = {name:'',digits:regions.map(r=>r.digit),clues:regions.map(r=>r.clue),final:finalClue,origin:'',checks:Array(7).fill(false)};
 export interface Progress {wins:Partial<Record<RegionId,string>>; final:string; code:string; opened:boolean}
